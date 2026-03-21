@@ -1,0 +1,78 @@
+{
+    "The Masters": {
+        "course": "Augusta National GC",
+        "location": "Augusta, Georgia",
+        "date": "April 9-12, 2026",
+        "colors": {
+            "primary": "#1a3a2a",
+            "secondary": "#d4af37",
+            "background": "#f0f7f2",
+            "text": "#1a3a2a"
+        },
+        "weights": {
+            "SG_TOTAL": 0.30,
+            "SG_APPROACH": 0.15,
+            "SCRAMBLING_PCT": 0.15,
+            "DRIVING_DISTANCE": 0.15,
+            "SG_PUTTING": 0.10,
+            "OWGR": 0.15
+        }
+    },
+    "PGA Championship": {
+        "course": "Aronimink GC",
+        "location": "Newtown Square, Pennsylvania",
+        "date": "May 11-17, 2026",
+        "colors": {
+            "primary": "#0a1628",
+            "secondary": "#c0c0c0",
+            "background": "#f0f2f5",
+            "text": "#0a1628"
+        },
+        "weights": {
+            "SG_TOTAL": 0.35,
+            "SG_APPROACH": 0.25,
+            "SCRAMBLING_PCT": 0.10,
+            "DRIVING_DISTANCE": 0.05,
+            "SG_PUTTING": 0.10,
+            "OWGR": 0.15
+        }
+    },
+    "US Open": {
+        "course": "Shinnecock Hills GC",
+        "location": "Southampton, New York",
+        "date": "June 18-21, 2026",
+        "colors": {
+            "primary": "#1a3a6b",
+            "secondary": "#bf0a30",
+            "background": "#f0f4f8",
+            "text": "#1a3a6b"
+        },
+        "weights": {
+            "SG_TOTAL": 0.25,
+            "SG_APPROACH": 0.15,
+            "SCRAMBLING_PCT": 0.25,
+            "DRIVING_DISTANCE": 0.10,
+            "SG_PUTTING": 0.10,
+            "OWGR": 0.15
+        }
+    },
+    "The Open": {
+        "course": "Royal Birkdale GC",
+        "location": "Southport, England",
+        "date": "July 16-19, 2026",
+        "colors": {
+            "primary": "#1a2f4a",
+            "secondary": "#d4af37",
+            "background": "#f0f4f8",
+            "text": "#1a2f4a"
+        },
+        "weights": {
+            "SG_TOTAL": 0.20,
+            "SG_APPROACH": 0.05,
+            "SCRAMBLING_PCT": 0.20,
+            "DRIVING_DISTANCE": 0.10,
+            "SG_PUTTING": 0.30,
+            "OWGR": 0.15
+        }
+    }
+}
