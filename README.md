@@ -89,6 +89,12 @@ who-will-win-the-next-major/
 
 ---
 
+## Documentation
+
+- [Project Brief](docs/project_brief.html) — original planning document
+
+---
+
 ## About
 
 Built as a first data science portfolio project by a first year data
